@@ -1,0 +1,2 @@
+# automatic_screenshots
+automatic_screenshots
